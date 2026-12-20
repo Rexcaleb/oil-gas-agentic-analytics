@@ -79,7 +79,19 @@ Four pages: **Overview** (headline petrol price and Nigeria output, Brent and pe
 change on last year, petrol against Brent) and **Flags** (every alert, filterable by topic). Power BI reads the CSV
 exports in `data/export`.
 
-Screenshots (add yours to `docs/`): `docs/overview.png`, `docs/nigeria_volve.png`, `docs/petrol_by_state.png`, `docs/flags.png`.
+### Overview
+![Overview page](docs/overview.png)
+
+### Nigeria and Volve
+![Nigeria and Volve page](docs/nigeria_volve.png)
+
+### Petrol by state
+![Petrol by state page](docs/petrol_by_state.png)
+
+### Flags
+![Flags page](docs/flags.png)
+
+A sample of the agent's output is in [docs/sample_briefing.md](docs/sample_briefing.md).
 
 ## Setup (Windows, PowerShell)
 
