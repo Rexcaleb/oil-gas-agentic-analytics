@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.env
+data/raw/**
+!data/raw/nbs/
+!data/raw/nbs/.gitkeep
+data/oil_gas.db
+data/export/
+data/clean/
+.pytest_cache/
